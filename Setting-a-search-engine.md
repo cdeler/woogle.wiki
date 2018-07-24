@@ -98,6 +98,8 @@ The analyzer tuning code is shown below: <br>
 &nbsp;   `"_source": ["title", "pageid"],`<br>
 &nbsp;   `"sort": [{"_score": "desc"}]`<br>
 `}`<br>
+In the search query, we use full-text search with changing the priority of fields.<br>
+in the field "title" the search is performed according to the complete correspondence
 
 
 
