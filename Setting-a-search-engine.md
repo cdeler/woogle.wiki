@@ -101,5 +101,6 @@ The analyzer tuning code is shown below: <br>
 In the search query, we use full-text search with changing the priority of fields.<br>
 in the field "title" the search is performed according to the complete correspondence
 
-
+## Information sources: <br>
+* ElasticSearch: a Complete Guide (Learning Path), Published on January 2017, Author: Bharvi Dixit & Rafal Kuc
 
