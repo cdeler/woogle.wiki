@@ -12,4 +12,5 @@ Meta table
 | ------------- | ------------- | ------------- |
 | [FK] integer | varchar(255) | varchar(255) |
 | 1 | pr | 100 |
+| 1 | last_time_updated | 17:16, 5 июля 2018‎ |
 | 1 | supercool_key | 203 |
