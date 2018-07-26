@@ -14,3 +14,29 @@ Meta table
 | 1 | pr | 100 |
 | 1 | last_time_updated | 17:16, 5 июля 2018‎ |
 | 1 | supercool_key | 203 |
+
+Example:
+```python
+from database_binding import insert
+
+class DBResponseProcessor(WikiResponseProcessor):
+    def process(self, response, db=True):
+        title = response.xpath('//title/text()').extract_first()
+        url = response.url
+        content = ''
+        
+        try:
+            text = response.xpath(
+                '//div[@class="mw-parser-output"]').extract()[0]
+        except IndexError:
+            return 0
+
+        soup = BeautifulSoup(text, 'lxml')
+        paragraph = soup.select('div.mw-parser-output > p')
+        for p in paragraph:
+            content += p.text
+            if p.nextSibling.name != 'p':
+                break
+
+        insert(title=title, url=url, text=content)
+```
