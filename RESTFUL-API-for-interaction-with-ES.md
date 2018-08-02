@@ -4,7 +4,7 @@ Example (request will return json objects):
 
 ## POST request: <br>
 Example (request will return json objects):
-`http://127.0.0.1:5000/?index=wiki&doc_type=page&id=id&params='{....}' `
+`http://127.0.0.1:5000/?index=wiki&doc_type=page&id=id&body='{....}' `
 
 ## DELETE request: <br>
 Example (request will return json objects):
