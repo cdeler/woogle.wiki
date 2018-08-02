@@ -1,3 +1,9 @@
+Launching:
+`docker-compose -f docker-compose.yml build/up/down`
+
+
+***
+
 ### GET request: <br>
 Example (request will return json objects):
 `http://127.0.0.1:5000/?index=wiki&doc_type=page&search='Australia' `
