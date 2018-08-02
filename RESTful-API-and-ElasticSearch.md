@@ -1,3 +1,19 @@
+### GET request: <br>
+Example (request will return json objects):
+`http://127.0.0.1:5000/?index=wiki&doc_type=page&search='Australia' `
+
+### POST request: <br>
+Example (request will return json objects):
+`http://127.0.0.1:5000/?index=wiki&doc_type=page&id=id&body='{....}' `
+
+### DELETE request: <br>
+Example (request will return json objects):
+`http://127.0.0.1:5000/?index=wiki&doc_type=page&id=id `
+
+***
+
+
+
 **If you run RESTful api and elasticsearch** separately on the local machine,<br>
 then use the following settings:
 [rest_api]<br>
@@ -17,6 +33,8 @@ port = 5000<br>
 [elasticsearch]<br>
 host = elasticsearch<br>
 port = 9200<br>
+
+***
 
 **P.S**: At the moment with each deployment of the micro-service, a data schema and 20 objects for testing are loaded into the ElasticSearch  <br> <br>
 **P.S(2)**: The next update will add features:<br>
