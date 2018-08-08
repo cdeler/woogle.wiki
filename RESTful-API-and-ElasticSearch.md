@@ -6,7 +6,7 @@ Launching:
 
 ### GET request: <br>
 Example (request will return json objects):
-`http://127.0.0.1:5000/?index=wiki&doc_type=page&search='Australia' `
+`http://127.0.0.1:5000/?index=wiki&doc_type=page&search='Australia'&search_mode=(short/normal/full)`
 
 ### POST request: <br>
 Example (request will return json objects):
