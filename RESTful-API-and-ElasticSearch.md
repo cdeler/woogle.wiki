@@ -10,8 +10,13 @@ Example (request will return json objects):
 
 ### POST request: <br>
 Example (request will return json objects):
-`http://127.0.0.1:5000/reindex`
-
+`http://127.0.0.1:5000/reindex`<br>
+{<br>
+       	"index": "wiki",<br>
+	"doc_type": "page",<br>
+	"id": 31,<br>
+	"body": {"title": "title_test", "url": "example_url", "content": "test", "page_rank": 0.0}<br>
+}<br>
 ### DELETE request: <br>
 Example (request will return json objects):
 `http://127.0.0.1:5000/?index=wiki&doc_type=page&id=id `
