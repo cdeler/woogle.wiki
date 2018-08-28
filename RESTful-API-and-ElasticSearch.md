@@ -15,7 +15,7 @@ Example (request will return json objects):
        	"index": "wiki",<br>
 	"doc_type": "page",<br>
 	"id": 31,<br>
-	"body": {"title": "title_test", "url": "example_url", "content": "test", "page_rank": 0.0}<br>
+	"body": {"pageid": 31, "title": "title_test", "url": "example_url", "content": "test", "page_rank": 0.0}<br>
 }<br>
 ### DELETE request: <br>
 Example (request will return json objects):
